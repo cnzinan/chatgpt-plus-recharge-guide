@@ -101,19 +101,19 @@
     <div class="steps">
       <div class="step">
         <div><h3>选套餐</h3><p>选 Plus 或对应的 Pro 档位，先看清价格和售后说明。</p></div>
-        <div class="shot"><!-- 替换为：<img src="images/1-xuanze-taocan.webp" alt="选择 ChatGPT Plus 套餐页面" loading="lazy"> -->截图位置：选择套餐</div>
+        <div class="shot"><img src="images/1-xuanze-taocan.webp" alt="选择 ChatGPT Plus 套餐页面" loading="lazy"></div>
       </div>
       <div class="step">
         <div><h3>提交信息，先做检查</h3><p>很多平台需要你在自己浏览器里复制一段 Session 信息。提交后系统先检查账号能不能充，比如是不是已有订阅，通过了再付款。</p></div>
-        <div class="shot"><!-- 替换为：<img src="images/2-zhanghao-jiancha.webp" alt="提交 Session 并检查账号" loading="lazy"> -->截图位置：账号检查（记得打码）</div>
+        <div class="shot"><img src="images/2-zhanghao-jiancha.webp" alt="提交 Session 并检查账号" loading="lazy"> </div>
       </div>
       <div class="step">
         <div><h3>支付宝或微信付款</h3><p>核对订单信息后付款，把订单号保存好，出问题要用。</p></div>
-        <div class="shot"><!-- 替换为：<img src="images/3-fukuan.webp" alt="支付宝微信付款页面" loading="lazy"> -->截图位置：付款页面</div>
+        <div class="shot"><img src="images/3-fukuan.webp" alt="支付宝微信付款页面" loading="lazy"> </div>
       </div>
       <div class="step">
         <div><h3>确认开通，然后退出所有设备</h3><p>刷新 ChatGPT 或退出重登，在“设置 → 账户”看到 Plus 和续费日期才算成功。最后到“设置 → 安全”退出所有设备。</p></div>
-        <div class="shot"><!-- 替换为：<img src="images/4-kaitong-chenggong.webp" alt="ChatGPT 设置显示 Plus" loading="lazy"> -->截图位置：开通成功（邮箱打码）</div>
+        <div class="shot"><img src="images/4-kaitong-chenggong.webp" alt="ChatGPT 设置显示 Plus" loading="lazy"> </div>
       </div>
     </div>
   </section>

@@ -94,19 +94,21 @@
 
 **第 1 步：选套餐。** 选 Plus，或者对应的 Pro 档位。先看清价格和售后说明。
 
-<!-- 截图：选择套餐页面，放在 images/1-xuanze-taocan.webp -->
+![选择套餐页面](images/1-xuanze-taocan.webp)
 
 **第 2 步：提交账号信息，先做检查。** 很多平台需要你在自己的浏览器里复制一段 Session 信息，提交后系统会先检查这个账号能不能充，比如是不是已经有订阅。检查通过再付款，可以少掉很多“付了钱充不上”的麻烦。Session 是什么、有什么风险，下一节单独讲。
 
-<!-- 截图：复制 Session 与账号检查页面，放在 images/2-zhanghao-jiancha.webp，注意打码 -->
+![复制 Session 与账号检查页面](images/2-zhanghao-jiancha.webp)
 
 **第 3 步：用支付宝或微信付款。** 确认订单信息无误后付款，保存好订单号。
 
-<!-- 截图：订单确认和付款页面，放在 images/3-fukuan.webp -->
+
+![订单确认和付款页面](订单确认和付款页面)
 
 **第 4 步：确认开通。** 刷新 ChatGPT，或者退出再登录，到“设置 → 账户”里看套餐是不是变成 Plus，有没有下次续费日期。平台显示成功不算数，账号里看到才算。
 
-<!-- 截图：ChatGPT 设置里显示 Plus 的页面，放在 images/4-kaitong-chenggong.webp，邮箱打码 -->
+
+![ChatGPT 设置里显示 Plus 的页面](images/4-kaitong-chenggong.webp)
 
 充值完成后，记得到“设置 → 安全”里退出所有设备。
 
