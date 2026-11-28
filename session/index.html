@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ChatGPT Session / accessToken 是什么？代充提交安全吗，怎么作废</title>
+<meta name="description" content="代充要你复制 Session 信息，安全吗？讲清 Session 和 accessToken 是什么、交出去意味着什么、充值后怎么让它作废，以及怀疑泄露时该怎么办。">
+<link rel="canonical" href="https://cnzinan.github.io/chatgpt-plus-recharge-guide/session/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Plus/Pro 避坑指南">
+<meta property="og:title" content="ChatGPT Session / accessToken 是什么？代充提交安全吗，怎么作废">
+<meta property="og:description" content="代充要你复制 Session 信息，安全吗？讲清 Session 和 accessToken 是什么、交出去意味着什么、充值后怎么让它作废，以及怀疑泄露时该怎么办。">
+<meta property="og:url" content="https://cnzinan.github.io/chatgpt-plus-recharge-guide/session/">
+<meta property="og:locale" content="zh_CN">
+<meta name="theme-color" content="#0f766e">
+<meta name="msvalidate.01" content="C6DEA2E1C4AD609721F789F27F12562E" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f766e'/%3E%3Cpath d='M18 33l9 9 19-20' stroke='white' stroke-width='7' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../assets/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "ChatGPT Session / accessToken 是什么？代充提交安全吗，怎么作废", "description": "代充要你复制 Session 信息，安全吗？讲清 Session 和 accessToken 是什么、交出去意味着什么、充值后怎么让它作废，以及怀疑泄露时该怎么办。", "inLanguage": "zh-CN", "dateModified": "2026-11-28", "mainEntityOfPage": "https://cnzinan.github.io/chatgpt-plus-recharge-guide/session/"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "首页", "item": "https://cnzinan.github.io/chatgpt-plus-recharge-guide/"}, {"@type": "ListItem", "position": 2, "name": "Session 安全", "item": "https://cnzinan.github.io/chatgpt-plus-recharge-guide/session/"}]}</script>
+
+</head>
+<body>
+
+<nav class="topbar" aria-label="站点导航">
+  <div class="wrap">
+    <a class="logo" href="../">Plus/Pro 避坑指南</a>
+    <a class="nav" href="../">首页</a>
+    <a class="nav" href="../jiage/">价格</a>
+    <a class="nav" href="../pro/">Pro 选档</a>
+    <a class="nav" href="../codex/">Codex</a>
+    <a class="nav on" href="../session/">Session 安全</a>
+    <a class="nav" href="../baocuo/">报错排查</a>
+    <a class="nav" href="../qita-fangshi/">其他方式</a>
+  </div>
+</nav>
+
+<main class="wrap" id="top">
+<div class="crumb"><a href="../">首页</a> / Session 安全说明</div>
+<header class="page-hero">
+  <h1>Session 信息是什么？代充时交出去安全吗</h1>
+  <p class="lead">很多代充平台不要密码，但要你复制一段 Session 信息。它不是密码，也不是没有风险。弄清楚它是什么，再决定交不交。</p>
+  <p class="updated">2026 年 11 月 28 日更新</p>
+</header>
+
+<article class="prose">
+  <h2>先说结论</h2>
+  <ul>
+    <li>Session 信息<b>不包含你的密码</b>；</li>
+    <li>但在它失效之前，<b>拿到它的人可以用你的身份访问账号</b>；</li>
+    <li>充值完成后<b>退出所有设备</b>，它就作废了。</li>
+  </ul>
+
+  <h2>它到底是什么</h2>
+  <p>你登录 ChatGPT 之后，网站不会每次都让你输密码，而是在浏览器里存一段登录凭证，用来证明“这个人已经登录过了”。代充平台让你复制的 Session 信息（里面通常带有 accessToken），就是这段凭证。</p>
+  <p>打个比方：密码是你家大门的钥匙，Session 像一张临时门禁卡。门禁卡上没写钥匙的样子，别人拿着它也配不出你的钥匙，但在门禁卡失效之前，刷一下照样能进门。</p>
+
+  <h2>为什么代充平台需要它</h2>
+  <p>平台要把订阅开到你的账号上，就得以你的身份完成一些操作。要密码的方式风险更大，所以现在多数平台改成让你提交 Session，由系统代你完成充值。正规平台只拿它来充值，充完就不再用。</p>
+  <p>问题在于，你没法从外面验证平台是不是真的“只用来充值”。所以关键不是“交不交”，而是<b>交给谁、交完之后怎么收回</b>。</p>
+
+  <h2>交出去之前</h2>
+  <ul>
+    <li>只粘贴到平台官网的充值页面里，<b>不发给客服，不发到任何群里</b>，私聊要的一律拒绝；</li>
+    <li>先按 <a href="../#signals">7 个信号</a> 检查平台，有一条不过关就别交；</li>
+    <li>确认复制的是你要充值的那个账号的信息，别在登着别的账号的浏览器里复制。</li>
+  </ul>
+
+  <h2>充值完成之后</h2>
+  <ol>
+    <li>先在 ChatGPT 里确认 Plus 或 Pro 已经生效；</li>
+    <li>打开“设置 → 安全”，选择退出所有设备；</li>
+    <li>重新登录。此时之前那段 Session 已经作废，平台手里的也一起失效了。</li>
+  </ol>
+  <div class="tip">下次再充值，重新复制一份新的，别用存着的旧信息。</div>
+
+  <h2>怀疑泄露了怎么办</h2>
+  <ul>
+    <li>马上在“设置 → 安全”里退出所有设备；</li>
+    <li>修改 ChatGPT 密码，如果是用谷歌、苹果账号登录的，检查那个账号的安全设置；</li>
+    <li>打开多因素认证；</li>
+    <li>翻一下最近的对话记录和已连接的应用，看有没有不是你操作的内容。</li>
+  </ul>
+
+  <h2>哪些要求绝对不能答应</h2>
+  <div class="warn-box">
+    要你提供密码、短信验证码、邮箱验证码；要你关闭两步验证；要你安装软件或浏览器插件；要你把 Session 私聊发给客服。遇到这些，直接换一家。
+  </div>
+</article>
+
+<section class="related">
+  <h2>继续看</h2>
+  <div class="pages">
+      <a class="pcard" href="../jiage/"><b>价格</b><span>ChatGPT 套餐价格与区别（2026）</span></a>
+      <a class="pcard" href="../pro/"><b>Pro 选档</b><span>ChatGPT Pro 100 / 200 / 500 怎么选</span></a>
+      <a class="pcard" href="../codex/"><b>Codex</b><span>Codex 怎么开通</span></a>
+      <a class="pcard" href="../baocuo/"><b>报错排查</b><span>ChatGPT 充值报错排查</span></a>
+      <a class="pcard" href="../qita-fangshi/"><b>其他方式</b><span>不用代充怎么开 ChatGPT Plus</span></a>
+  </div>
+  <div class="cta" style="margin-top:28px">
+    <h2>三条都满足，再比价格</h2>
+    <p>不要密码 · 充到自己的账号 · 退款和售后写在网站上</p>
+    <a class="btn" href="https://t.3ms.run/chatgpt-plus-daichong" rel="sponsored noopener">查看 ChatGPT Plus / Pro 套餐</a>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p><b>关于本站：</b>根据公开信息和使用经验整理，不构成购买建议。本站包含推广链接。<!-- 请如实写明你与推广平台的关系，例如：作者通过文中链接可能获得佣金。 -->中国大陆不在 OpenAI 支持的地区之内，第三方代充存在账号受限和政策变动的不确定性，请了解风险后自行决定。</p>
+    <p><b>参考来源：</b></p>
+    <ul>
+      <li><a href="https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus" rel="noopener">OpenAI 帮助中心：What is ChatGPT Plus?</a></li>
+      <li><a href="https://help.openai.com/en/articles/9793128-about-chatgpt-pro-tiers" rel="noopener">OpenAI 帮助中心：About ChatGPT Pro tiers</a></li>
+      <li><a href="https://help.openai.com/en/articles/11369540-codex-and-chatgpt-plan-usage-limits" rel="noopener">OpenAI 帮助中心：Codex and ChatGPT plan usage limits</a></li>
+      <li><a href="https://bleepingcomputer.com/news/artificial-intelligence/openai-doubles-chatgpt-pro-usage-limits-after-backlash-over-planned-50-percent-cut" rel="noopener">BleepingComputer：Pro 额度翻倍（2026-10-29）</a></li>
+      <li><a href="https://thenewstack.io/openai-chatgpt-codex-shared-limits/" rel="noopener">The New Stack：ChatGPT 与 Codex 共享额度（2026-11-02）</a></li>
+      <li><a href="https://www.tokenpost.com/news/technology/52070" rel="noopener">TokenPost：用户反馈账号被停用（2026-11-08）</a></li>
+    </ul>
+    <p>最后更新：2026-11-28 · 内容有误或过时，欢迎到 <a href="https://github.com/cnzinan/chatgpt-plus-recharge-guide/issues" rel="noopener">GitHub 仓库</a> 提 Issue。与 OpenAI 没有隶属关系，ChatGPT、OpenAI 为其权利人的商标。</p>
+  </div>
+</footer>
+
+</body>
+</html>
