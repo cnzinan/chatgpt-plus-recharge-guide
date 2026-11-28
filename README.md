@@ -8,16 +8,16 @@
 
 我的核心建议就两句：**不交密码，不用共享号。** 剩下的，就是看清价格、流程和售后。
 
-**🌐 在线阅读：** [网站版（排版更好，分专题）](https://YOUR_NAME.github.io/chatgpt-plus-pro-chongzhi-zhinan/)
+**🌐 在线阅读：** [网站版（排版更好，分专题）](https://cnzinan.github.io/chatgpt-plus-recharge-guide/)
 
 | 专题 | 讲什么 |
 |---|---|
-| [套餐价格与区别](https://YOUR_NAME.github.io/chatgpt-plus-pro-chongzhi-zhinan/jiage/) | Free、Go、Plus、Pro 怎么选，额度怎么算 |
-| [Pro 100 / 200 / 500 怎么选](https://YOUR_NAME.github.io/chatgpt-plus-pro-chongzhi-zhinan/pro/) | 三档区别、最近的调整和升级建议 |
-| [Codex 与 12 月共享额度](https://YOUR_NAME.github.io/chatgpt-plus-pro-chongzhi-zhinan/codex/) | 登录方式、credits，以及 12 月的新规则 |
-| [Session 安全说明](https://YOUR_NAME.github.io/chatgpt-plus-pro-chongzhi-zhinan/session/) | 它是什么、交出去意味着什么、怎么作废 |
-| [充值报错排查](https://YOUR_NAME.github.io/chatgpt-plus-pro-chongzhi-zhinan/baocuo/) | 被拒、没到账、重复扣费、账号停用 |
-| [不用代充的方法](https://YOUR_NAME.github.io/chatgpt-plus-pro-chongzhi-zhinan/qita-fangshi/) | 海外卡、App Store、Google Play、PayPal、虚拟卡 |
+| [套餐价格与区别](https://cnzinan.github.io/chatgpt-plus-recharge-guide/jiage/) | Free、Go、Plus、Pro 怎么选，额度怎么算 |
+| [Pro 100 / 200 / 500 怎么选](https://cnzinan.github.io/chatgpt-plus-recharge-guide/pro/) | 三档区别、最近的调整和升级建议 |
+| [Codex 与 12 月共享额度](https://cnzinan.github.io/chatgpt-plus-recharge-guide/codex/) | 登录方式、credits，以及 12 月的新规则 |
+| [Session 安全说明](https://cnzinan.github.io/chatgpt-plus-recharge-guide/session/) | 它是什么、交出去意味着什么、怎么作废 |
+| [充值报错排查](https://cnzinan.github.io/chatgpt-plus-recharge-guide/baocuo/) | 被拒、没到账、重复扣费、账号停用 |
+| [不用代充的方法](https://cnzinan.github.io/chatgpt-plus-recharge-guide/qita-fangshi/) | 海外卡、App Store、Google Play、PayPal、虚拟卡 |
 
 ## 目录
 
